@@ -1,0 +1,14 @@
+C:\Users\danie\Downloads\CrudEstudiantes\bin\Debug\net9.0\CrudEstudiantes.exe
+C:\Users\danie\Downloads\CrudEstudiantes\bin\Debug\net9.0\CrudEstudiantes.deps.json
+C:\Users\danie\Downloads\CrudEstudiantes\bin\Debug\net9.0\CrudEstudiantes.runtimeconfig.json
+C:\Users\danie\Downloads\CrudEstudiantes\bin\Debug\net9.0\CrudEstudiantes.dll
+C:\Users\danie\Downloads\CrudEstudiantes\bin\Debug\net9.0\CrudEstudiantes.pdb
+C:\Users\danie\Downloads\CrudEstudiantes\obj\Debug\net9.0\CrudEstudiantes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\Downloads\CrudEstudiantes\obj\Debug\net9.0\CrudEstudiantes.AssemblyInfoInputs.cache
+C:\Users\danie\Downloads\CrudEstudiantes\obj\Debug\net9.0\CrudEstudiantes.AssemblyInfo.cs
+C:\Users\danie\Downloads\CrudEstudiantes\obj\Debug\net9.0\CrudEstudiantes.csproj.CoreCompileInputs.cache
+C:\Users\danie\Downloads\CrudEstudiantes\obj\Debug\net9.0\CrudEstudiantes.dll
+C:\Users\danie\Downloads\CrudEstudiantes\obj\Debug\net9.0\refint\CrudEstudiantes.dll
+C:\Users\danie\Downloads\CrudEstudiantes\obj\Debug\net9.0\CrudEstudiantes.pdb
+C:\Users\danie\Downloads\CrudEstudiantes\obj\Debug\net9.0\CrudEstudiantes.genruntimeconfig.cache
+C:\Users\danie\Downloads\CrudEstudiantes\obj\Debug\net9.0\ref\CrudEstudiantes.dll

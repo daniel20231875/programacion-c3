@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "CrudEstudiantes/1.0.0": {
+        "runtime": {
+          "CrudEstudiantes.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CrudEstudiantes/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
